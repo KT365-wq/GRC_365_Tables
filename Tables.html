@@ -15,19 +15,39 @@
 		src:url("Spectral-Regular.ttf")
 	} #page {
 		width: 928px;
-		height: 1224px;
+		height: 1335px;
 		background: white;
 		margin: 0 auto;
 		//padding: 48px;
 		boarder: 1px solid darkgrey;
 		box-shadow: 2px 3px 6px darkgrey;
-	} #banner{
+	}  ul {
+		width: 800px;
+		height: 50px;
+		// background: lightblue;
+		margin: 36px auto;
+		display: grid;
+		grid-template: auto / repeat(6,auto);
+	} li {
+		list-style: none;
+		font: 12pt/3em Helvetica, Arial, sans-serif;
+		text-align: center;
+		background: #e5d8b6;
+		border-radius: 12px;
+		margin: 3px;
+	} a {
+		text-decoration: none;
+		color: black;
+	} a li:hover {
+		background: #d9b6df;
+		transition: background 1s;
+	}#banner{
 		width: 100%;
 	} h1{
-		font: 30pt;
+		font: 30pt LemonSlice;
 		text-align: center;
 	} h2{
-		text: 10pt;
+		font: 20pt Spectral;
 		text-align: center; 
 	} table{
 		width: 800px;
@@ -41,12 +61,12 @@
 		background: rgba(255,255,255,0.5);
 	} th{
 		//background: white;
-		font-family: Spectral;
+		font-family: OrangeSlice;
 	} td, th{
 		padding: 6px 8px;
 		text-align: center;
 	} td{
-		font-family: OrangeSlice;
+		font-family: Spectral;
 	}
 	</style>
 	</head>
@@ -54,6 +74,14 @@
 <body>
 	<div id="page">
 		<img id="banner" src="hello banner  offical.jpg" />
+		<ul>
+			<a href="Video"><li>Home</li></a>
+			<a href="Portolio"><li>Portolio</li></a>
+			<a href="Video"><li>Video</li></a>
+			<a href="Video"><li>Grid</li></a>
+			<a href="Animation"><li>Animation</li></a>
+			<a href="Portolio"><li>Table</li></a>
+		</ul>
 		<h1>Page Guide</h1>
 		<h2> Welcome to the information summary!</h2>
 	<table>
@@ -68,22 +96,22 @@
         <tr>
             <td>Portfolio</td>
             <td>Digital drawings</td>
-            <td>A short page displaying 5 <br>different digital drawings</br></td>
+            <td>Vote on the best drawing!</br> There are 5 in total!</td>
         </tr>
         <tr>
-            <td>Custom Card Project</td>
+            <td>Introduction Animation</td>
             <td>Video</td>
-            <td>An introductory video into a <br>long-term project.</br></td>
+            <td>An opening video of what <br> I hope to acheive!</br></td>
         </tr>
         <tr>
-            <td>TBD</td>
-            <td>N/A</td>
-            <td>TBA</td>
+            <td>Grid</td>
+            <td>Digital Drawings</td>
+            <td>Art Fight 2026!</td>
         </tr>
         <tr>
-			<td>TBD</td>
-            <td>N/A</td>
-            <td>TBA</td>
+			<td>Animation</td>
+            <td>Web Page</td>
+            <td>Learn about aniamtion!</td>
         </tr>
         <tr>
             <td>TBD</td>
